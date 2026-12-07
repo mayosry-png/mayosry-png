@@ -14,19 +14,20 @@
 </div>
 
 ## 🧭 About me
+Statistical Process Control and Quality Assurance are at the core of my professional journey. With a PhD in Statistical Process Control and Quality Assurance and over 15 years of experience in Quality Management, Integrated Management Systems, and Operational Excellence, I focus on transforming processes, improving performance, and turning data into actionable insights.
 
-Statistical quality control is my field: a PhD in it, ten years of quality assurance behind it,
-and now business process work at an engineering firm. The question I keep coming back to is the
-same one, whether the product is confectionery, cosmetics or concrete: **what will this batch
-actually deliver, and how sure are we?**
+The question that has consistently guided my work across different industries — from cosmetics and food manufacturing to engineering and construction — is: **How can we measure process performance, understand its variations, and continuously improve its outcomes?**
 
-Machine learning is how I answer it when there are too many variables for a control chart. The
-projects below are that work applied to construction materials and site quality data.
+My growing interest in Data Science and Machine Learning builds naturally on my statistical background, allowing me to explore advanced analytics and predictive models, particularly in engineering and construction quality data.
 
 - 🏗️ **Business Process Section Head** at SQUARE Engineering Firm, Cairo, since October 2023
 - 🎓 **PhD, Statistical Quality Control and Quality Assurance**, Cairo University
-- 🧪 Ten years in quality assurance across food, cosmetics and engineering
-- 📐 I build the analysis the way I used to build a control plan: baseline first, then the claim
+- 🧪 **15+ years of experience** across cosmetics, food manufacturing, and engineering, covering Quality Assurance, Integrated Management Systems, and Operational Excellence
+- 📐 Specialized in ISO Management Systems, Six Sigma, Process Improvement, Risk Management, and Performance Measurement
+- 🤖 Exploring Data Science and Machine Learning to advance statistical analysis, predictive quality, and data-driven decision-making
+
+**My approach:** Establish the baseline, understand the process, validate the data, and turn evidence into measurable improvement.
+
 
 <p align="center">
 <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Black%20Belt-6A0DAD?style=flat-square" alt="Lean Six Sigma Black Belt" />
