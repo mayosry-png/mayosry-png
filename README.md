@@ -29,7 +29,6 @@ projects below are that work applied to construction materials and site quality 
 - 📐 I build the analysis the way I used to build a control plan: baseline first, then the claim
 
 <p align="center">
-<img src="https://img.shields.io/badge/PhD-Statistical%20Quality%20Control-1F6FEB?style=flat-square" alt="PhD" />
 <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Black%20Belt-6A0DAD?style=flat-square" alt="Lean Six Sigma Black Belt" />
 <img src="https://img.shields.io/badge/TOGAF-10%20Foundation-0B4F6C?style=flat-square" alt="TOGAF 10 Foundation" />
 <img src="https://img.shields.io/badge/ISO%20Lead%20Auditor-FSSC%2022000%20%2F%20ISO%2022000-0F766E?style=flat-square" alt="ISO Lead Auditor" />
@@ -79,15 +78,18 @@ projects below are that work applied to construction materials and site quality 
 
 | Project | The question it answers | What it found |
 |:--|:--|:--|
-| **[Concrete Compressive Strength Prediction](https://github.com/mayosry-png/concrete-strength-prediction)**<br/>`Python` `scikit-learn` `pandas` | Concrete only proves its strength at 28 days, long after it is in the formwork. What will this mix actually deliver? | **RMSE 5.43 MPa, R² 0.908** on mix designs the model never saw, from 1005 lab records across 428 mixes (UCI, Yeh) |
+| **[Concrete Compressive Strength Prediction](https://github.com/mayosry-png/concrete-strength-prediction)**<br/>`Python` `scikit-learn` `pandas` | Concrete only proves its strength at 28 days, long after it is in the formwork. What will this mix actually deliver? | **RMSE 5.43 MPa, R² 0.908** on mix designs the model never saw, from 1005 lab records across 428 mixes |
 | **[Concrete Mix Cost Optimizer](https://github.com/mayosry-png/concrete-mix-cost-optimizer)**<br/>`Python` `scikit-learn` `pandas` | A specification asks for 30 MPa. Which mix is the cheapest that still clears it? | **63.70 USD/m³ against a 94.53 median**, 32.6% less. The pick held **92.0%** of the time, **98.5%** with a 5 MPa margin |
+| **[Construction Safety Analytics](https://github.com/mayosry-png/construction-safety-analytics)**<br/>`Python` `pandas` `Power BI`<br/>[Live dashboard ↗](https://mayosry-png.github.io/construction-safety-analytics/) | Where does harm concentrate on site, and what can the reporting data not tell you about why? | 18,701 recordable cases: falls and slips are **21.2% of cases but 34.3% of lost days**, and framing runs at **6.90** per 200,000 hours against the sector's 1.82 |
+| **[Earned Value Cost Control](https://github.com/mayosry-png/earned-value-cost-control)**<br/>`Python` `pandas`<br/>[Live dashboard ↗](https://mayosry-png.github.io/earned-value-cost-control/) | Will this job finish over budget, and which of the standard forecast rules is least wrong? | On 8 real projects the textbook EAC rule was **worst at 17.4% error** and the simplest rule was **best at 5.7%**; the honest 80% band at half-way is about **12% wide** |
+| **[Construction Schedule Control](https://github.com/mayosry-png/construction-schedule-control)**<br/>`Python` `pandas` `matplotlib` | Can the plan's completion date be believed, and how much buffer does 80% confidence need? | **P(finish by the planned date) = 0 of 10,000** simulated futures; 80% confidence needs **113 working days** beyond the contract date that the schedule does not have |
+| **[Federal Procurement Analytics](https://github.com/mayosry-png/construction-procurement-analytics)**<br/>`Python` `pandas` `Power BI`<br/>[Live dashboard ↗](https://mayosry-png.github.io/construction-procurement-analytics/) | Where is the federal construction money, and how crowded is the field when a contractor gets there? | 57,220 awards worth **$97.44B**: the top 1% of awards carry **53.2%** of the value, and **35.0%** of sampled awards drew a single offer |
+| **[Concrete SPC Control Charts](https://github.com/mayosry-png/concrete-spc-control-charts)**<br/>`Python` `matplotlib` `pytest` | Is this batch actually out of control, or is it normal variation? | The finding that comes first: of 996 mix-and-age cells, **987 hold a single test** and none holds three, so the chart limits are marked provisional instead of being presented as a process history |
 
+Every repo uses real, cited data, and every README states what its numbers cannot tell you.
 The strength model scores **4.30 MPa** RMSE on a naive random split and **5.43 MPa** on genuinely
-new mix designs. That gap is the leak, and both numbers are in the README next to each other.
-At 45 MPa and above the cost optimizer cannot promise 95% at any margin up to 7 MPa, and it says
-so instead of pretending.
-
-More projects on construction data are in the works.
+new mix designs; that gap is the leak, and both numbers sit next to each other in the repo. At
+45 MPa and above the cost optimizer cannot promise 95% at any margin up to 7 MPa, and it says so.
 
 ## 🎓 Background
 
@@ -114,6 +116,15 @@ certificates from alx_africa.
 - **Process first.** A model is only useful if it answers a question someone on site is
   already asking, and if the uncertainty is stated plainly enough to act on.
 
+## 🇪🇬 نبذة بالعربي
+
+<div dir="rtl">
+
+<p><strong>محمود يسري</strong> — دكتوراه في ضبط الجودة الإحصائي وضمان الجودة من جامعة القاهرة، ورئيس قسم تحسين العمليات في SQUARE Engineering بالقاهرة، وقبل ذلك عشر سنوات في ضمان الجودة في قطاعي الغذاء والتجميل.</p>
+
+<p>أعمل على السؤال الذي يواجه كل مهندس جودة: <strong>ماذا ستُعطي هذه الدفعة فعلاً، وما مدى ثقتنا في ذلك؟</strong> وعندما تتعدد المتغيرات أكثر من قدرة لوحة الضبط، يكون تعلم الآلة هو الأداة.</p>
+
+<p>المشاريع هنا تُطبّق ذلك على مواد البناء وبيانات جودة التنفيذ: تقدير مقاومة الخرسانة قبل الصب، واختيار الخلطة الأقل تكلفة التي تحقق المقاومة المطلوبة، وقياس مدى ثبات هذا القرار على خلطات لم يرها النموذج من قبل. الكود والبيانات في كل مستودع، وكل رقم يعود إلى سكريبت وتقرير.</p>
 
 </div>
 
