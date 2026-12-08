@@ -94,19 +94,27 @@ new mix designs; that gap is the leak, and both numbers sit next to each other i
 
 ## 🎓 Background
 
-**Business Process Section Head**, SQUARE Engineering Firm, Cairo, since October 2023.
-Governance, risk management, compliance and process improvement: policies, procedures, RACI
-and SIPOC matrices, authority matrices, business architecture reviews, and compliance audits
-against ISO 9001:2015, ISO 14001:2015 and ISO 45001:2018.
+**Professional Experience**
+🏗️ Business Process Section Head – SQUARE Engineering Projects (October 2023–Present).
+🏭 Quality Assurance Manager – El Rashidi El Mizan Confectionery Factories (2016–2023).
+🧴 Senior Quality Assurance – EVA Cosmetics (2014-2016).
+🏢 Marico – Previous experience in the cosmetics manufacturing sector(2011-2014).
 
-**PhD, Statistical Quality Control and Quality Assurance**, Cairo University, 2018-2021,
-with an M.Sc. and a professional diploma in the same field. Before that, ten years in quality
-assurance, including QA Manager at El Rashidi El Mizan Confectionery Factories (2016-2023)
-and Senior QA at EVA Cosmetics.
+**Academic Qualifications**
+    **FGSSR - Faculty of Graduate Studies for Statistical Research at Cairo University**
+🎓 PhD in Statistical Process Control and Quality Assurance – Cairo University (2018–2021).
+🎓 M.Sc. in Statistical Control and Quality Assurance(2015-2016).
+🎓 Professional Diploma in Statistical Control and Quality Assurance(2014-2015).
+    **Ain Shams University**
+🎓 Bachelor's degree(B.A.Sc), Agriculture , Biochemistry
 
-**Credentials:** Lean Six Sigma Black Belt (Kennesaw State University), TOGAF 10 Foundation,
-FSSC 22000 / ISO 22000 Lead Auditor (CQI/IRCA), and Machine Learning and Data Science
-certificates from alx_africa.
+**Professional Certifications:** 
+🤖 Machine Learning and Data Science – ALX Africa.
+🏅 Lean Six Sigma Black Belt (SSBB) – Kennesaw State University.
+📐 TOGAF 10 Foundation.
+🏭 Business Analysis Fundamentals
+📋 Certified Lead Auditor: ISO 9001, ISO 14001, ISO 45001, ISO 22000, FSSC 22000, and BRC.
+🤖 McKinsey Forward Program..
 
 ## 🧪 How I work
 
@@ -116,16 +124,6 @@ certificates from alx_africa.
   file in `reports/`.
 - **Process first.** A model is only useful if it answers a question someone on site is
   already asking, and if the uncertainty is stated plainly enough to act on.
-
-## 🇪🇬 نبذة بالعربي
-
-<div dir="rtl">
-
-<p><strong>محمود يسري</strong> — دكتوراه في ضبط الجودة الإحصائي وضمان الجودة من جامعة القاهرة، ورئيس قسم تحسين العمليات في SQUARE Engineering بالقاهرة، وقبل ذلك عشر سنوات في ضمان الجودة في قطاعي الغذاء والتجميل.</p>
-
-<p>أعمل على السؤال الذي يواجه كل مهندس جودة: <strong>ماذا ستُعطي هذه الدفعة فعلاً، وما مدى ثقتنا في ذلك؟</strong> وعندما تتعدد المتغيرات أكثر من قدرة لوحة الضبط، يكون تعلم الآلة هو الأداة.</p>
-
-<p>المشاريع هنا تُطبّق ذلك على مواد البناء وبيانات جودة التنفيذ: تقدير مقاومة الخرسانة قبل الصب، واختيار الخلطة الأقل تكلفة التي تحقق المقاومة المطلوبة، وقياس مدى ثبات هذا القرار على خلطات لم يرها النموذج من قبل. الكود والبيانات في كل مستودع، وكل رقم يعود إلى سكريبت وتقرير.</p>
 
 </div>
 
