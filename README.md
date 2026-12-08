@@ -95,25 +95,41 @@ new mix designs; that gap is the leak, and both numbers sit next to each other i
 ## 🎓 Background
 
 **Professional Experience**
+
 🏗️ Business Process Section Head – SQUARE Engineering Projects (October 2023–Present).
+
 🏭 Quality Assurance Manager – El Rashidi El Mizan Confectionery Factories (2016–2023).
+
 🧴 Senior Quality Assurance – EVA Cosmetics (2014-2016).
+
 🏢 Marico – Previous experience in the cosmetics manufacturing sector(2011-2014).
 
 **Academic Qualifications**
+
     **FGSSR - Faculty of Graduate Studies for Statistical Research at Cairo University**
+    
 🎓 PhD in Statistical Process Control and Quality Assurance – Cairo University (2018–2021).
+
 🎓 M.Sc. in Statistical Control and Quality Assurance(2015-2016).
+
 🎓 Professional Diploma in Statistical Control and Quality Assurance(2014-2015).
+
     **Ain Shams University**
+    
 🎓 Bachelor's degree(B.A.Sc), Agriculture , Biochemistry
 
 **Professional Certifications:** 
+
 🤖 Machine Learning and Data Science – ALX Africa.
+
 🏅 Lean Six Sigma Black Belt (SSBB) – Kennesaw State University.
+
 📐 TOGAF 10 Foundation.
+
 🏭 Business Analysis Fundamentals
+
 📋 Certified Lead Auditor: ISO 9001, ISO 14001, ISO 45001, ISO 22000, FSSC 22000, and BRC.
+
 🤖 McKinsey Forward Program..
 
 ## 🧪 How I work
