@@ -106,7 +106,7 @@ new mix designs; that gap is the leak, and both numbers sit next to each other i
 
 **Academic Qualifications**
 
-    **FGSSR - Faculty of Graduate Studies for Statistical Research at Cairo University**
+ **FGSSR - Faculty of Graduate Studies for Statistical Research at Cairo University**
     
 🎓 PhD in Statistical Process Control and Quality Assurance – Cairo University (2018–2021).
 
@@ -114,7 +114,7 @@ new mix designs; that gap is the leak, and both numbers sit next to each other i
 
 🎓 Professional Diploma in Statistical Control and Quality Assurance(2014-2015).
 
-    **Ain Shams University**
+  **Ain Shams University**
     
 🎓 Bachelor's degree(B.A.Sc), Agriculture , Biochemistry
 
