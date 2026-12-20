@@ -88,8 +88,8 @@ My growing interest in Data Science and Machine Learning builds naturally on my 
 | **[Concrete SPC Control Charts](https://github.com/mayosry-png/concrete-spc-control-charts)**<br/>`Python` `matplotlib` `pytest` | Is this batch actually out of control, or is it normal variation? | The finding that comes first: of 996 mix-and-age cells, **987 hold a single test** and none holds three, so the chart limits are marked provisional instead of being presented as a process history |
 | **[Business Process Excellence Platform](https://github.com/mayosry-png/process-excellence-platform)**<br/>`Python` `FastAPI` `Streamlit` `SQLite` | In a document review and approval cycle, where does the time really go, and which stage is breaking the SLA? | On a **synthetic** 90-day event log (870 cases): **81.7%** of 864 completed cases met the 24 h SLA, **Legal Review held 95% of all waiting** (4,571 h, mean 4.5 h, p90 11.8 h), and rework touched **15%** of cases |
 
-
 **Also, a web app:** **[My Library](https://github.com/mayosry-png/my-library)** is an online library built with PHP and MySQL: browsing, search and category filtering, user accounts, favorites, reading history, and an admin dashboard for books, authors and categories.
+
 Every repo uses real, cited data, and every README states what its numbers cannot tell you.
 The strength model scores **4.30 MPa** RMSE on a naive random split and **5.43 MPa** on genuinely
 new mix designs; that gap is the leak, and both numbers sit next to each other in the repo. At
