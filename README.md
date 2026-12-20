@@ -91,7 +91,7 @@ My growing interest in Data Science and Machine Learning builds naturally on my 
 | **[Intelligent Quality & Risk Analytics](https://github.com/mayosry-png/intelligent-quality-risk-analytics)**<br/>`Python` `SciPy` `scikit-learn` `Streamlit` | A plant raises nonconformities every day. Where do they really come from, and which ones will come back? | On a **synthetic** 180-day log (4,320 lots, 781 records): **7,959 DPMO**, one line × defect-type cell carrying **20%** of all records, **Cp 1.44 / Cpk 1.38** where the process is stable and normal, and a recurrence model that **did not beat the rule set** (ROC AUC 0.60 against 0.70). |
 
 
-Every repo except the process platform uses real, cited data, and every README states what its numbers cannot tell you; that one runs on a synthetic event log by design.
+Every repo except the process and quality platforms uses real, cited data, and every README states what its numbers cannot tell you; those two run on synthetic logs by design.
 The strength model scores **4.30 MPa** RMSE on a naive random split and **5.43 MPa** on genuinely
 new mix designs; that gap is the leak, and both numbers sit next to each other in the repo. At
 45 MPa and above the cost optimizer cannot promise 95% at any margin up to 7 MPa, and it says so.
