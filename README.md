@@ -90,7 +90,7 @@ My growing interest in Data Science and Machine Learning builds naturally on my 
 
 **Also, a web app:** **[My Library](https://github.com/mayosry-png/my-library)** is an online library built with PHP and MySQL: browsing, search and category filtering, user accounts, favorites, reading history, and an admin dashboard for books, authors and categories.
 
-Every repo uses real, cited data, and every README states what its numbers cannot tell you.
+Every repo except the process platform uses real, cited data, and every README states what its numbers cannot tell you; that one runs on a synthetic event log by design.
 The strength model scores **4.30 MPa** RMSE on a naive random split and **5.43 MPa** on genuinely
 new mix designs; that gap is the leak, and both numbers sit next to each other in the repo. At
 45 MPa and above the cost optimizer cannot promise 95% at any margin up to 7 MPa, and it says so.
